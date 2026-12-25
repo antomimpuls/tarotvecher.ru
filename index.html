@@ -12,8 +12,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&amp;family=Lora:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <script>
 const SITE_SETTINGS = {
-  'phoneNumber': '+79036362458',
-  'psychicName': 'Лидия Николаевна',
+  'phoneNumber': '+79508463235',
+  'psychicName': 'Амелия',
   'city': 'Москва (район Таганский)',
   'address': 'г. Москва, ул. Верхняя Радищевская, д. 15/2, кабинет 12',
   'enableRedirect': false,
@@ -21,8 +21,8 @@ const SITE_SETTINGS = {
   'redirectDelaySeconds': 15,
   'siteUrl': 'https://tarotvecher.ru/',
   'whatsappMessage': 'Здравствуйте, хочу обратиться к вам за помощью.',
-  'telegramEnabled': 1,
-  'telegramNickname': 'Lidya_00',
+  'telegramEnabled': true,
+  'telegramNickname': 'Amelia_9898',
   'yandexMetrikaId': '112714456',
   'psychicImageURL': 'https://tarotvecher.ru/photo-21a029202bca4b7e8a519908237d62f7.jpg',
   'workingHours': 'ежедневно 08:00-22:00',
@@ -32,16 +32,16 @@ const SITE_SETTINGS = {
   "maxEnabled": false,
   "maxUrl": ""
 };
-const PSYCHIC_NAME=SITE_SETTINGS.psychicName||'Лидия Николаевна';
+const PSYCHIC_NAME=SITE_SETTINGS.psychicName||'Амелия';
 const PHONE_DIGITS=(SITE_SETTINGS.phoneNumber||'').replace(/\D/g,'');
 const WHATSAPP_MESSAGE=PSYCHIC_NAME ? `Здравствуйте, ${PSYCHIC_NAME}! Хочу обратиться к вам за помощью.` : 'Здравствуйте, хочу обратиться к вам за помощью.';
 const ENCODED_MESSAGE=encodeURIComponent(WHATSAPP_MESSAGE);
-const WA_URL=PHONE_DIGITS?`https://wa.me/${PHONE_DIGITS}?text=${ENCODED_MESSAGE}`:'';
-const FALLBACK_WA_URL=PHONE_DIGITS?`https://wa.me/${PHONE_DIGITS}`:'https://wa.me/79085498163';
+const WA_URL="https://wa.me/79508463235?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%90%D0%BC%D0%B5%D0%BB%D0%B8%D1%8F%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%B2%D0%B0%D0%BC%20%D0%B7%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E.";
+const FALLBACK_WA_URL="https://wa.me/79508463235?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%90%D0%BC%D0%B5%D0%BB%D0%B8%D1%8F%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%B2%D0%B0%D0%BC%20%D0%B7%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E.";
 const TARGET_WA_URL=WA_URL||FALLBACK_WA_URL;
 const TELEGRAM_ENABLED=Number(SITE_SETTINGS.telegramEnabled||0)===1;
 const TELEGRAM_NICKNAME=(SITE_SETTINGS.telegramNickname||'').replace(/^@+/,'');
-const TELEGRAM_URL=TELEGRAM_ENABLED&&TELEGRAM_NICKNAME?`https://t.me/${TELEGRAM_NICKNAME}?text=${ENCODED_MESSAGE}`:'';
+const TELEGRAM_URL="https://t.me/Amelia_9898?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%90%D0%BC%D0%B5%D0%BB%D0%B8%D1%8F%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%B2%D0%B0%D0%BC%20%D0%B7%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E.";
 
 const SITE_STATS_TRACKER_CONFIG = {
     projectUrl: "https://stats.vulkanblok.ru",
@@ -1294,11 +1294,12 @@ body .contact-list a:is(#contactWa,#contactTg,#contactMax,#contactPhone,#contact
  body .sticky-messengers.sticky-messengers:not(.is-open)>.btn:is(.btn-wa,.btn-tg){padding-inline:6px!important;gap:4px!important}
 }
 </style>
+<!-- wrap-42e55afd9f 02785124eb49 -->
 </head>
 <body>
 <div class="sticky-messengers" id="stickyMessengers">
-<a class="btn btn-wa" data-wa="true" data-msg-url="https://wa.me/79085498163" rel="noopener" target="_blank">Написать в WhatsApp</a>
-<a class="btn btn-tg" data-telegram="true" data-msg-url="https://t.me/anna_more_magic" rel="noopener" target="_blank">Написать в Telegram</a>
+<a class="btn btn-wa" data-wa="true" data-msg-url="https://wa.me/79508463235" rel="noopener" target="_blank">Написать в WhatsApp</a>
+<a class="btn btn-tg" data-telegram="true" data-msg-url="https://t.me/Amelia_9898" rel="noopener" target="_blank">Написать в Telegram</a>
 </div>
 <section class="hero">
 <div class="container">
@@ -1422,7 +1423,7 @@ body .contact-list a:is(#contactWa,#contactTg,#contactMax,#contactPhone,#contact
 <p>Телефон: </p>
 <p>Email: </p>
 </div><p style="font-size:0.9rem;color:#9cb7d1;font-style:italic;margin-bottom:30px">Дата последнего обновления: 4 февраля 2026 года</p><h2>1. Основные принципы</h2><p>В документе указано, какие сведения обрабатывает сайт, в каком объёме и как обеспечивается их безопасность.</p><p>Пользование сайтом и отправка обращения означают ваше согласие с условиями обработки персональных данных.</p><h2>2. Какие сведения могут быть запрошены</h2><p>Мы запрашиваем лишь сведения, которые нужны для связи с вами, разбора запроса и сопровождения консультации.</p><ul><li>Сведения для связи: имя, номер телефона, email и мессенджер</li><li>Материалы запроса: добровольно переданные тексты, фотографии, голосовые сообщения и другие сведения</li><li>Техническая информация: cookie, IP-адрес, вид устройства и настройки браузера</li></ul><h2>3. Цели использования данных</h2><p>Эти сведения нужны, чтобы поддерживать связь с клиентом, оказывать услуги, вести обязательную отчётность и улучшать сервис.</p><ul><li>Подготовка консультации и сопровождение вашего запроса</li><li>Учёт поступивших обращений, расчётов и подготовка обязательной отчётности</li><li>Изучение обезличенной статистики для улучшения работы сайта</li></ul><h2>4. Раскрытие и передача сведений</h2><p>Без вашего согласия персональные данные не передаются третьим лицам, за исключением прямо предусмотренных законом случаев.</p><p>Когда закон требует раскрыть сведения, передаётся только минимально необходимый объём информации.</p><h2>5. Способы защиты информации</h2><p>Для защиты используются организационные и технические меры: разделение прав доступа, контроль хранения и регулярная проверка процессов.</p><p>Работать с данными могут лишь специалисты, которым они необходимы для выполнения своих задач.</p><h2>6. Использование cookie и сервисов аналитики</h2><p>С помощью cookie и инструментов аналитики сайт оценивает стабильность работы, посещаемость и удобство интерфейса.</p><p>Настройки браузера позволяют ограничить cookie; при этом некоторые функции могут работать не в полном объёме.</p><h2>7. Ваши права как пользователя</h2><p>Вы вправе обратиться с запросом об уточнении, обновлении, ограничении обработки либо удалении персональных данных.</p><p>Чтобы воспользоваться своими правами, отправьте запрос на указанный email или в мессенджер, приложив сведения для идентификации обращения.</p><h2>8. Связь по вопросам персональных данных</h2><div class="company-info">
-<p>Телефон: <a href="tel:+7 (908) 549-81-63" style="color:#38bdf8;text-decoration:none">+7 (908) 549-81-63</a></p>
+<p>Телефон: <a href="tel:+79508463235" style="color:#38bdf8;text-decoration:none">+7 (950) 846-32-35</a></p>
 <p>Email: <a href="mailto:info@tarotvecher.ru" style="color:#38bdf8;text-decoration:none">info@tarotvecher.ru</a></p>
 <p>Сайт: <a href="https://tarotvecher.ru/" style="color:#38bdf8;text-decoration:none" target="_blank">https://tarotvecher.ru</a></p>
 </div><p style="text-align:center;margin-top:40px">Продолжение пользования сайтом означает согласие с текущей редакцией политики.</p></div>
@@ -1696,7 +1697,7 @@ function replaceNamePlaceholders(name){
 }
 
 function setImagesAndTexts(){
-    const psychicName = SETTINGS.psychicName || 'Лидия Николаевна';
+    const psychicName = SETTINGS.psychicName || 'Амелия';
     replaceNamePlaceholders(psychicName);
     const ogDescription = document.querySelector('meta[property="og:description"]');
     if (ogDescription && ogDescription.content && psychicName) {
